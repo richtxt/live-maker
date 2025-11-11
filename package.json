@@ -1,0 +1,13 @@
+{
+  "name": "live-maker",
+  "version": "1.0.0",
+  "description": "Headless timeline arranger inspired by Ableton Live",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["audio", "timeline", "ableton"],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs"
+}
