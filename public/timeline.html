@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Live Maker Timeline Demo</title>
+    <link rel="stylesheet" href="timeline.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="browser">
+        <h1>Sample Browser</h1>
+        <ul>
+          <li class="sample" draggable="true" data-sample-id="kick-01" data-sample-name="Kick" data-sample-length="1">
+            Kick (1 beat)
+          </li>
+          <li class="sample" draggable="true" data-sample-id="snare-01" data-sample-name="Snare" data-sample-length="1">
+            Snare (1 beat)
+          </li>
+          <li class="sample" draggable="true" data-sample-id="hat-loop" data-sample-name="Hi-Hat Loop" data-sample-length="2">
+            Hi-Hat Loop (2 beats)
+          </li>
+        </ul>
+      </aside>
+      <main class="workspace">
+        <header class="transport">
+          <button id="play">Play</button>
+          <button id="stop">Stop</button>
+          <span id="status">Drop a sample to begin</span>
+        </header>
+        <section id="timeline" class="timeline" data-total-beats="8">
+          <div class="grid" role="presentation"></div>
+          <div class="clips" aria-live="polite"></div>
+        </section>
+        <section class="events">
+          <h2>Audio Engine Events</h2>
+          <ul id="events"></ul>
+        </section>
+      </main>
+    </div>
+    <script src="../src/timeline/AbletonTimeline.js"></script>
+    <script src="timeline.js" type="module"></script>
+  </body>
+</html>
